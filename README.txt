@@ -1,0 +1,1 @@
+Upload index.html and sw.js to GitHub Pages. Existing Firebase configuration and rules are unchanged. Sign in with the authorized account. Test with fictional data on two devices. Internet required. Shared document has Firestore 1 MiB limit. Scheduled backups are not enabled; backup and restore controls have been removed. Do not use real staff data until library approval.
